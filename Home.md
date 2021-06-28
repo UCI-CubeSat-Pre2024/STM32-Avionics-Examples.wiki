@@ -1,6 +1,6 @@
-#Welcome to the STM32-Avionics-Examples wiki!
+# Welcome to the STM32-Avionics-Examples wiki!
 
-##Overview:
+## Overview:
 
 The wiki is for documenting code that has been made by developers and any useful insights that you have found, you can document your projects by creating wiki pages for them here if you think they will be necessary. This wiki page will also serve as a way to document also any other debugging tips or hints.
 
