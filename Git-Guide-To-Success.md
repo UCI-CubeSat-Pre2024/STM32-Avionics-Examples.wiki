@@ -14,14 +14,24 @@ When working with Git its important to understand the actions you are taking bec
 # Git Software Installation and Tools
 ***
 
-## **Installation**
+## **Git Installation**
 
 You can install git on your target platform from here [https://git-scm.com/downloads](https://git-scm.com/downloads).
 Depending on the operating system you are using I would suggest looking up on Youtube or your search engine “how to install git on <Target Operating System>” for a nice guided video on how to install the current version of git to your system.
 
+## **Version Control UI Tools**
+* **Github Desktop** is a simple software tool that helps give users a simple tool to do basic git operations and manage their code that has been cloned on their machine
+* **Tower** is a more powerful tool that students can use for free that offers more advanced visualization and capabilities for managing software repositories.
+
+## **Diff Tools**
+When you encounter merge events you'll need a good diff tool to help identify the changes you want to keep and changes you want to remove. Here are some free tools that you can configure in your git settings to have work.
+* Kdiff3
+* Beyond Compare
+
 ## **Common Pitfalls**
 
-
+# Authors
+* Adrian Osorio (Undergraduate Student in CSE)
 
 
 
