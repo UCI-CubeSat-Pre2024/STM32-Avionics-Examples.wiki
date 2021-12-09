@@ -6,18 +6,22 @@ SPI is a synchronous (clock synchronized) full-duplex (both ways, simultaneously
 
 ### Wires and Explanation
 There are three (half-duplex) or four (full-duplex) connections in SPI. The STM32 can be configured either way, but for this case we’ll assume a full-duplex setup. The four lines are:
-* SCLK - Clock (master is the source for this)
-* MOSI - Master out/Slave in (output from master)
-* MISO - Master in/Slave out (output from slave)
-* CS - Chip select (master uses to indicate transmission)
+| Line | Description                                        |
+| :--: | :------------------------------------------------- |
+| SCLK | Clock (master is the source for this)              |
+| MOSI | Master out/Slave in (output from master)           |
+| MISO | Master in/Slave out (output from slave)            |
+| CS   | Chip select (master uses to indicate transmission) |
 
 ### Nucleo Board Pinout
+![](https://os.mbed.com/media/uploads/jeromecoutant/nucleo_l476rg_arduino_right_2017_4_21.png)
 The STM32 and the Nucleo board have support for multiple SPI buses. In my example, I used SPI1. The [Arm Mbed site](https://os.mbed.com/platforms/ST-Nucleo-L476RG/) seems to have the best pinout diagrams. I used the following connections (STM32/Nucleo board pins):
-
-* PB3/D3: SPI1_SCLK
-* PA7/D11: SPI1_MOSI
-* PA6/D12: SPI1_MISO
-* PB6/D10: SPI_CS
+| Pin     | Configuration            |
+| :-----: | :----------------------- |
+| PB3/D3  | SPI1_SCLK                |
+| PA7/D11 | SPI1_MOSI                |
+| PA6/D12 | SPI1_MISO                |
+| PB6/D10 | GPIO_Output (for SPI_CS) |
 
 These connections are configured in the IDE project’s .ioc file (under Connectivity > SPI1), except for CS. The chip select GPIO is just configured as a GPIO Output. This means we express in code whenever we wish to send a message from the master.
 
